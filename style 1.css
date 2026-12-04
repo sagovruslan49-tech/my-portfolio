@@ -1,0 +1,29 @@
+
+/* Основные настройки страницы */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Приветственный блок */
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+}
+
+/* Карточки курсов */
+.course-card {
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Эффект при наведении */
+.course-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 0.75rem 1.5rem
+                rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Подвал сайта */
+footer {
+    margin-top: 60px;
+}
